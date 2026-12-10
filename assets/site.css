@@ -53,3 +53,9 @@ a.btn:active, .store-badge:active { transform: scale(0.97); }
 @media (prefers-reduced-motion: reduce) {
   .rise { opacity: 1; transform: none; }
 }
+
+/* A film captured full screen, with its level bar at the very top where the frame's island would sit: that frame draws none */
+.phone.no-island::before { display: none; }
+
+/* A level strip narrower than the screen sits in the middle instead of hugging the left edge; a wider one still slides */
+.strip { margin-inline: auto; }
